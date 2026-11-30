@@ -25,7 +25,7 @@ window.Archive = (() => {
   function readerURL(id,state) {const p=params(state);p.set('article',id);if(japanese)p.set('lang','ja');return 'read.html?'+p;}
   function listURL(state) {const p=params(state);return t('./','index-ja.html')+(p.size?'?'+p:'')+'#timeline';}
   function topicURL(topic) {return t('./','index-ja.html')+'?topic='+encodeURIComponent(topic)+'#timeline';}
-  async function json(path) {const r=await fetch(path+'?v=reading-20261024');if(!r.ok)throw Error('無法讀取資料');return r.json();}
+  async function json(path) {const r=await fetch(path+(path==='data.json'||path==='content-relay.json'?'?v=relay-archive-20261130':'?v=reading-20261024'));if(!r.ok)throw Error('無法讀取資料');return r.json();}
   function readSession(key) {try{return JSON.parse(sessionStorage.getItem(key)||'null')}catch{return null}}
   function saveSession(key,value) {try{sessionStorage.setItem(key,JSON.stringify(value))}catch{}}
   return {japanese,t,labels,topics,escape,normalize,defaults,readState,params,rows,readerURL,listURL,topicURL,json,readSession,saveSession};
