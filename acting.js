@@ -68,9 +68,8 @@
   const milestones = [
     {
       year: '2001', title: '久保史緒里出生',
-      ja: {title: '久保史緒里 誕生', text: '2001年7月14日、宮城県生まれ。', sourceLabel: 'プロフィール'},
+      ja: {title: '久保史緒里 誕生', text: '2001年7月14日、宮城県生まれ。'},
       text: '2001年7月14日，出生於宮城縣。',
-      source: 'https://www.nikkansports.com/baseball/news/202510080001292.html', sourceLabel: '人物簡介',
     },
     {
       year: '2016', title: '以三期生身分加入乃木坂46',
@@ -151,7 +150,7 @@
       return `<article class="milestone">
       <span>${m.year} · ${t('生涯里程碑','主な節目')}</span>
       <h3>${esc(copy.title)}</h3>
-      <p>${esc(copy.text)} <a href="${esc(m.source)}" target="_blank" rel="noopener noreferrer">${esc(copy.sourceLabel || t('來源','出典'))} ↗</a>${m.interview ? ` · <a href="${esc(m.interview)}" target="_blank" rel="noopener noreferrer">${t('久保本人訪談','本人インタビュー')} ↗</a>` : ''}${m.related ? ` · <a href="${esc(m.related.url)}" target="_blank" rel="noopener noreferrer">${esc(copy.relatedLabel || m.related.label)} ↗</a>` : ''}</p>
+      <p>${esc(copy.text)}${m.source ? ` <a href="${esc(m.source)}" target="_blank" rel="noopener noreferrer">${esc(copy.sourceLabel || t('來源','出典'))} ↗</a>` : ''}${m.interview ? ` · <a href="${esc(m.interview)}" target="_blank" rel="noopener noreferrer">${t('久保本人訪談','本人インタビュー')} ↗</a>` : ''}${m.related ? ` · <a href="${esc(m.related.url)}" target="_blank" rel="noopener noreferrer">${esc(copy.relatedLabel || m.related.label)} ↗</a>` : ''}</p>
     </article>`;
     }).join('');
   }
