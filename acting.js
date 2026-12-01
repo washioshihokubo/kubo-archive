@@ -67,6 +67,12 @@
   const statusNames={completed:'已上映／播畢／演出',ongoing:'播出中',upcoming:'即將上映／播出',unknown:'狀態待確認'};
   const milestones = [
     {
+      year: '2001', title: '久保史緒里出生',
+      ja: {title: '久保史緒里 誕生', text: '2001年7月14日、宮城県生まれ。', sourceLabel: 'プロフィール'},
+      text: '2001年7月14日，出生於宮城縣。',
+      source: 'https://www.nikkansports.com/baseball/news/202510080001292.html', sourceLabel: '人物簡介',
+    },
+    {
       year: '2016', title: '以三期生身分加入乃木坂46',
       ja: {"title": "乃木坂46に3期生として加入", "text": "2016年9月4日、15歳で乃木坂46の3期生オーディションに合格。12人の3期生のひとりとして乃木坂46に加入した。", "sourceLabel": "3期生加入のお知らせ"},
       text: '2016 年 9 月 4 日，15 歲的久保史緒里通過最終甄選，成為乃木坂46三期生的 12 位新成員之一。',
