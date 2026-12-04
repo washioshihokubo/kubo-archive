@@ -1136,14 +1136,14 @@
     "category": "串流作品",
     "title": "神のクイズ",
     "role": "小牧香奈",
-    "date": "2026年12月4日配信預定",
+    "date": "2026年12月4日全 8 集一次上架",
     "description": "天才解剖醫透過遺體留下的線索，破解與罕見疾病有關的死亡謎團。",
     "source": "https://shiorikubo.com/s/m19/news/detail/10016",
     "roleDescription": "國立法醫解剖中心優秀的年輕解剖醫，與初島晴人等人一同追查謎團。",
     "image": "acting-images/work-33.jpg",
-    "status": "upcoming",
+    "status": "completed",
     "start": "2026-12-04",
-    "verifiedAt": "2026-10-30",
+    "verifiedAt": "2026-12-04",
     "sourceLabel": "作品官方資料",
     "imageType": "宣傳圖",
     "sortDate": "2026-12-04",
@@ -1155,13 +1155,17 @@
       {
         "label": "久保史緒里官方作品表（角色名）",
         "url": "https://shiorikubo.com/s/m19/diary/works/list"
+      },
+      {
+        "label": "Prime Video",
+        "url": "https://www.amazon.co.jp/dp/B0HPB54LC2"
       }
     ],
     "imageSource": "https://prcdn.freetls.fastly.net/release_image/4612/2184/4612-2184-4ab6ba790feb430fe204e95fce867fe4-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "imageCredit": "圖片出處：作品官方網站／官方公告；權利歸各作品權利人所有。",
     "imageMissingReason": "目前未取得可核對的官方圖片，請參閱下方作品來源。",
     "ja": {
-      "date": "2026年12月4日配信予定",
+      "date": "2026年12月4日・全8話一挙配信",
       "roleDescription": "国立法医解剖センターに勤める若手の解剖医。初島晴人との出会いをきっかけに、解剖医としての自分のあり方を考えるようになる。",
       "description": "元脳外科医の初島晴人が、遺体に残された手がかりを読み解く。原因不明の死と希少疾患のつながりを探る医療ミステリー。"
     }
