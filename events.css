@@ -1,0 +1,161 @@
+.chapter{--violet:#6d587f;--fine:#a695b1;--serif:Georgia,'Times New Roman','Noto Serif TC','Songti TC','Yu Mincho','PMingLiU',serif}
+.chapter,.chapter *{box-sizing:border-box}
+.chapter [hidden],.chapter[hidden]{display:none!important}
+.chapter{position:relative;isolation:isolate;color:#383243;background:linear-gradient(111deg,#f0edf4,#f4f1f6 42%,#eeedf5 78%,#e5e8f1);border-bottom:1px solid #dbd6e2}
+.chapter[data-story=birthday]{background:linear-gradient(110deg,#f9edeb,#fcf5f0 40%,#f4e9ef);--violet:#895972;--fine:#af8291;color:#543442}
+.chapter .flora{position:absolute;right:0;bottom:0;width:16.5%;height:100%;color:var(--violet);pointer-events:none;z-index:-1}
+.chapter .ribbon{position:absolute;left:4.65%;top:0;color:var(--violet);width:22px;opacity:.87}
+.next-main{padding:30px 13.8% 30px 9.3%;display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);align-items:center;gap:3%}
+.next-head{display:flex;align-items:center;gap:14px;color:var(--violet);font:11px/1.6 var(--serif);letter-spacing:2.25px;margin:0 0 12px}
+.next-head i{width:32px;height:1px;background:var(--fine)}
+.next-head span{font:13px/1.6 var(--serif);letter-spacing:1.6px}
+.chapter h2{margin:0;font:normal 29px/1.4 var(--serif);letter-spacing:1.3px;color:inherit}
+.chapter .event-time,.chapter .event-links{display:flex;align-items:center;flex-wrap:wrap;font-size:12px;letter-spacing:.6px;line-height:1.65;margin-top:6px;color:#56515e}
+.event-time svg{flex-shrink:0;margin-right:7px}
+.chapter .event-time span+span:before{content:"";height:10px;display:inline-block;margin:0 13px;border-left:1px solid var(--fine);vertical-align:middle}
+.chapter .event-links{gap:23px;margin:10px 0 -8px;color:var(--violet)}
+.chapter button{background:none;color:inherit;border:none;padding:0;text-align:inherit}
+.chapter .event-links>*{display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:1px;min-height:34px}
+.chapter .event-links>*:hover{text-decoration:underline;text-underline-offset:5px}
+.chapter [aria-expanded=true] svg{transform:rotate(180deg)}
+.chapter .timer{display:flex;flex-direction:column;gap:16px;align-items:center;margin-top:6px}
+.chapter .digits{width:100%;display:grid;align-items:start;grid-template-columns:repeat(4,1fr);max-width:414px}
+.chapter .digits>div{display:grid;gap:7px;text-align:center;position:relative}
+.chapter .digits b{font:normal clamp(39px,4.55vw,56px)/1.05 'Times New Roman',serif;color:#4f425f;font-variant-numeric:lining-nums tabular-nums;letter-spacing:.025em}
+.chapter[data-story=birthday] .digits b{color:#6b4559}
+.chapter .digits small{font-size:12px;letter-spacing:.1em;color:var(--violet)}
+.chapter .digits>div+div:before{content:"";width:3px;height:3px;position:absolute;left:-1px;top:25%;border-radius:100%;background:var(--fine);box-shadow:0 13px var(--fine)}
+.chapter .clock-meta{font-size:12px;letter-spacing:1px;display:flex;align-items:center;gap:14px;color:#625a6c;white-space:nowrap;font-variant-numeric:tabular-nums}
+.chapter .clock-meta i{width:3px;height:3px;border-radius:100%;background:var(--fine)}
+.chapter-dialog{width:min(91vw,480px);background:#faf8f5;color:#342e3a;padding:34px 35px 30px;border:1px solid #e1dce3;box-shadow:0 18px 76px #28213936}
+.chapter-dialog::backdrop{background:rgba(40,34,48,.38)}
+.chapter-dialog h3{font:26px/1.42 Georgia,'Yu Mincho','PMingLiU',serif;letter-spacing:1px;margin:10px 0}
+.chapter-dialog p{line-height:1.9;font-size:14px}
+.chapter-dialog div{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;margin-top:18px;padding-top:14px;border-top:1px solid #ded7df}
+.chapter-dialog a{color:#675373;text-decoration:underline;text-underline-offset:4px}
+.chapter-dialog button{color:#51465b;background:none;border:1px solid #cec4d3;border-radius:2px;padding:7px 18px}
+.chapter-dialog .tag{font:11px Georgia,serif;letter-spacing:2.5px;color:#765f88}
+@media(min-width:781px) and (max-width:1050px){
+.next-main{padding:26px 8.8% 26px 8%;gap:2%}
+.chapter .ribbon{left:3.5%;width:18px}
+.chapter .flora{width:12%;opacity:.72}
+.next-head{letter-spacing:1.6px;gap:9px;font-size:10px}
+.next-head i{width:20px}
+.next-head span{font-size:12px;letter-spacing:1px}
+.chapter h2{font-size:25px}
+.chapter .clock-meta{font-size:11px}
+.chapter .event-time{letter-spacing:0}
+html[lang=ja] .archive-home .hero h1{font-size:3.7vw}
+}
+@media(max-width:780px){
+.chapter{margin:0 23px}
+.next-main{display:flex;flex-direction:column;gap:0;align-items:stretch;position:relative;padding:26px 18px 62px;text-align:center}
+.next-head{justify-content:center;gap:10px;letter-spacing:1.75px;font-size:10px;margin-bottom:11px}
+.next-head i{width:23px}
+.next-head span{font-size:12px;letter-spacing:.6px}
+.chapter .ribbon{left:4.3%;width:15px}
+.chapter .flora{width:112px;height:125px;opacity:.53}
+.chapter h2{font-size:24px}
+.chapter .event-time{justify-content:center;letter-spacing:0;font-size:11px;gap:0}
+.chapter .event-time span+span:before{margin:0 9px}
+.chapter .digits{max-width:340px}
+.chapter .digits b{font-size:clamp(32px,9.8vw,44px)}
+.chapter .digits>div{gap:4px}
+.chapter .digits small{font-size:11px}
+.chapter .digits>div+div:before{width:2px;height:2px;box-shadow:0 10px var(--fine)}
+.chapter .timer{margin-top:17px;gap:12px}
+.chapter .clock-meta{font-size:11px;gap:10px;letter-spacing:.6px}
+.chapter .event-links{position:absolute;left:0;bottom:10px;width:100%;justify-content:center;gap:32px;margin:0}
+.chapter .event-links>*{min-height:40px}
+.archive-home .topbar {gap:7px}
+.archive-home .top-right{margin-left:0}
+}
+@media(max-width:410px){
+.next-head{display:grid;gap:4px;justify-items:center;margin-bottom:8px}
+.next-head span{font-size:13px;letter-spacing:1.4px}
+.next-head i{display:none}
+.next-main{padding:19px 9px 59px}
+.chapter h2{font-size:22px}
+html[lang=ja] .archive-home .hero h1{font-size:8.8vw}
+}
+@media(max-width:360px){
+.chapter{margin:0 14px}
+.chapter .event-links{gap:22px}
+.chapter .event-time svg{display:none}
+}
+@media(max-width:515px){
+ .chapter .flora{width:76px;height:88px;opacity:.52}
+ .archive-home .top-right{margin-left:auto}
+}
+@media(max-width:370px){
+ .chapter .flora{width:55px;height:68px}
+ .chapter[data-story=birthday] .digits b{font-size:30px}
+ .archive-home .hero h1{font-size:min(8.5vw,30px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#list-nav{border:0;padding:0;background:none;color:#735b86;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font:inherit;min-height:36px}
+#list-nav:before{content:"";width:5px;height:5px;border-radius:50%;background:#a689b4}
+#list-nav[hidden],#agenda[hidden],.chapter-dialog a[hidden]{display:none!important}
+#list-nav:hover{text-decoration:underline;text-underline-offset:4px}
+#event-times{white-space:pre-line;letter-spacing:.6px}
+.chapter.days-only .digits{display:block}
+.chapter.days-only .digits>div{display:flex;align-items:baseline;justify-content:center;gap:11px}
+.chapter.days-only .digits>div:before{content:'還有';font-size:15px;letter-spacing:2px;color:var(--violet)}
+html[lang=ja] .chapter.days-only .digits>div:before{content:'あと'}
+.chapter.days-only .digits>div:has(small[hidden]):before,.chapter.days-only .clock-meta i,.chapter.days-only #clock-tw{display:none}
+.chapter.days-only .digits small{font-size:15px}
+.chapter.days-only .digits b{font-size:56px}
+.chapter.days-only .timer{gap:10px}
+.chapter[data-story=birthday] .digits{grid-template-columns:repeat(4,1fr)}
+#agenda{padding:26px 9.3% 14px;border-bottom:1px solid #ded7df;background:linear-gradient(102deg,#faf8f7,#f6f3f7);color:#393041}
+#agenda header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+#agenda h2{font:normal 22px/1.5 Georgia,'Yu Mincho',PMingLiU,serif;margin:0;letter-spacing:2px}
+#agenda h2:before{content:"";display:inline-block;width:17px;border-bottom:1px solid #866f98;margin:0 11px 7px 0}
+#agenda button{border:0;margin:0;padding:0;background:transparent;color:#725b82}
+#agenda #fold{min-height:36px;font-size:12px;letter-spacing:1px}
+#agenda .line-item{display:grid;grid-template-columns:26% 1fr auto;gap:10px;align-items:center;border-top:1px solid #dcd6df;width:100%;text-align:left;padding:14px 8px;line-height:1.45}
+#agenda .line-item:hover{background:#ece6f173}
+#agenda .line-item[aria-current=true]{background:#ece5f149}
+#agenda .line-name,#agenda time{display:flex;flex-direction:column;gap:4px}
+#agenda time{font:17px/1.3 Georgia,serif;letter-spacing:1.5px;color:#675977}
+#agenda .at,#agenda .category{font:11px/1.6 Arial,'Microsoft JhengHei',sans-serif;letter-spacing:1px;color:#706774}
+#agenda .row-title{font:17px/1.5 Georgia,'Yu Mincho',PMingLiU,serif;letter-spacing:1px;color:#38313c}
+#agenda .category:before{content:"";display:inline-block;vertical-align:middle;width:6px;height:6px;margin:0 8px 2px 1px;background:#b0a8a6;border-radius:50%}
+#agenda .major .category:before{background:#9178a5}
+#agenda .special .category:before{background:#c68198}
+#agenda .line-action{font-size:12px;letter-spacing:1px}
+#agenda .empty-agenda{color:#6a6371;letter-spacing:.5px;font-size:13px}
+@media(max-width:1020px){
+ .archive-home .top-right{gap:12px}
+}
+@media(max-width:870px){
+ .archive-home .top-right{gap:8px}
+}
+@media(max-width:710px){
+ #agenda{padding:14px 23px 10px}
+ #agenda header{margin-bottom:6px}
+ #agenda h2{font-size:19px}
+ #agenda .line-item{grid-template-columns:1fr auto;gap:3px;padding:12px 3px}
+ #agenda time{grid-column:1/-1;align-items:center;flex-direction:row;font-size:14px;gap:10px}
+ #agenda .line-name{gap:2px}
+ #agenda .row-title{font-size:15px}
+ #agenda .line-action{font-size:11px}
+ .chapter.days-only .digits b{font-size:41px}
+ .chapter.days-only .timer{gap:7px}
+}
+@media(max-width:555px){
+ .archive-home .top-right{margin-left:auto}
+}
+@media(max-width:365px){
+ .archive-home .topbar .top-right{gap:5px}
+ .archive-home .topbar .top-right .classic-link{padding:5px}
+ .archive-home .top-right .history-link{padding-inline:0}
+}
+.archive-home .top-right{flex-wrap:wrap}
+.chapter-dialog #event-detail-title{overflow-wrap:anywhere}
+.chapter-dialog #event-times{font-size:13px}
+#agenda .birthday .category:before{background:#c68198}
+.chapter .event-time span{overflow-wrap:anywhere}
+#list-nav:focus-visible,#agenda button:focus-visible{outline-offset:2px}
+@media(max-width:900px){.archive-home .topbar{gap:12px}}
+@media(max-width:710px){#agenda .row-title{overflow-wrap:anywhere}}

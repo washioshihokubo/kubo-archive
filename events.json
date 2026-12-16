@@ -1,0 +1,56 @@
+[
+  {
+    "id": "minamida-20261221",
+    "kind": "regular",
+    "date": "2026-12-21",
+    "time": "22:00",
+    "source": "https://www.ktv.jp/minamidaminami/",
+    "zh": {"title":"《南田南弁護士は天才肌》播出","place":"關西電視台・富士電視網","text":"久保史緒里飾演朝日小春。此為日本電視播出時間。"},
+    "ja": {"title":"『南田南弁護士は天才肌』放送","place":"カンテレ・フジテレビ系","text":"朝日小春役で出演。日本での放送予定です。"}
+  },
+  {
+    "id": "kyoto-o-release",
+    "kind": "major",
+    "date": "2026-12-25",
+    "time": null,
+    "source": "https://kyoto-o-movie.com/",
+    "zh": {"title":"《巨頭ｵ》日本上映","place":"日本院線","text":"久保史緒里飾演田島詩穗。各地戲院場次不同，這裡按日本上映日計算天數。"},
+    "ja": {"title":"映画『巨頭ｵ』公開","place":"日本国内","text":"田島詩穂役で出演。上映時刻は劇場ごとに異なるため、日本の公開日までの日数を表示しています。"}
+  },
+  {
+    "id": "kyoto-o-shinjuku-1",
+    "kind": "major",
+    "date": "2026-12-25",
+    "time": "16:55",
+    "source": "https://ttcg.jp/theatre_shinjuku/topics/2026/12041200_38256.html",
+    "zh": {"title":"《巨頭ｵ》首日見面會","place":"東京・テアトル新宿｜映後場","text":"第一場於日本時間 15:20 開映，久保史緒里預計在映後與劇組一同登台。倒數以見面會開始時間 16:55 為準。"},
+    "ja": {"title":"『巨頭ｵ』初日舞台挨拶","place":"テアトル新宿｜上映後の回","text":"15:20の回の上映後に登壇予定。カウントダウンは舞台挨拶の開始予定時刻、16:55（日本時間）に合わせています。"}
+  },
+  {
+    "id": "kyoto-o-shinjuku-2",
+    "kind": "major",
+    "date": "2026-12-25",
+    "time": "18:05",
+    "source": "https://ttcg.jp/theatre_shinjuku/topics/2026/12041200_38256.html",
+    "zh": {"title":"《巨頭ｵ》首日見面會","place":"東京・テアトル新宿｜映前場","text":"第二場由久保史緒里與劇組預計於日本時間 18:05 登台，電影在見面會後於 18:35 開映。"},
+    "ja": {"title":"『巨頭ｵ』初日舞台挨拶","place":"テアトル新宿｜上映前の回","text":"第2回は上映前の舞台挨拶です。日本時間18:05に登壇予定で、本編の上映は18:35からです。"}
+  },
+  {
+    "id": "minamida-20261228",
+    "kind": "regular",
+    "date": "2026-12-28",
+    "time": "22:00",
+    "source": "https://news.fod.fujitv.co.jp/article/15710",
+    "zh": {"title":"《南田南弁護士は天才肌》最終回","place":"關西電視台・富士電視網","text":"久保史緒里飾演朝日小春。此為最終回在日本的電視播出時間。"},
+    "ja": {"title":"『南田南弁護士は天才肌』最終回","place":"カンテレ・フジテレビ系","text":"朝日小春役で出演。最終回の日本での放送予定です。"}
+  },
+  {
+    "id": "mei-fun-live-2027",
+    "kind": "major",
+    "date": "2027-01-20",
+    "time": "18:30",
+    "source": "https://event.1242.com/events/mei_zettaihappy/",
+    "zh": {"title":"畑芽育とFUN Live","place":"東京・NHK Hall","text":"久保史緒里與搞笑組合 Rainbow 受邀擔任嘉賓。日本時間 17:30 開放入場，倒數以 18:30 開演為準。"},
+    "ja": {"title":"畑芽育とFUN Live","place":"東京・NHKホール","text":"久保史緒里とレインボーがゲスト出演。日本時間17:30開場、18:30の開演までをカウントダウンします。"}
+  }
+]
