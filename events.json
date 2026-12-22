@@ -82,11 +82,11 @@
   },
   {
     "id": "mei-fun-live-2027",
-    "kind": "major",
-    "date": "2027-01-20",
-    "time": "18:30",
+    "kind": "regular",
+    "date": "2026-12-22",
+    "time": null,
     "source": "https://event.1242.com/events/mei_zettaihappy/",
-    "zh": {"title":"畑芽育とFUN Live","place":"東京・NHK Hall","text":"久保史緒里與搞笑組合 Rainbow 受邀擔任嘉賓。日本時間 17:30 開放入場，倒數以 18:30 開演為準。"},
-    "ja": {"title":"畑芽育とFUN Live","place":"東京・NHKホール","text":"久保史緒里とレインボーがゲスト出演。日本時間17:30開場、18:30の開演までをカウントダウンします。"}
+    "zh": {"title":"《畑芽育とFUN Live》公演取消公告","place":"東京・NHK Hall","text":"主辦方於 12 月 22 日宣布，原訂 2027 年 1 月 20 日舉辦、久保史緒里與 Rainbow 擔任嘉賓的公演取消。退票方式以主辦方後續公告為準。"},
+    "ja": {"title":"『畑芽育とFUN Live』公演中止のお知らせ","place":"東京・NHKホール","text":"久保史緒里とレインボーがゲスト出演予定だった2027年1月20日の公演について、主催者が12月22日に中止を発表しました。払い戻し方法は主催者の案内をご確認ください。"}
   }
 ]
