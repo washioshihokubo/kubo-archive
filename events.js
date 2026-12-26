@@ -146,7 +146,7 @@
       ? fullDate(jp) + t('（日本日期）','（日本時間）')
       : '日本　'+fullDate(jp)+' '+jp.time+'\n'+t('台灣　','台湾　')+fullDate(tw)+' '+tw.time);
     $('#official').href = e.source;
-    $('#official').textContent = (e.kind === 'birthday' ? t('官方個人資料','公式プロフィール') : t('官方資訊','公式情報'))+' ↗';
+    $('#official').textContent = (e.sourceLabel || (e.kind === 'birthday' ? t('官方個人資料','公式プロフィール') : t('官方資訊','公式情報')))+' ↗';
     dialog.showModal();
   }
   function append(parent, tag, cls, text) {
