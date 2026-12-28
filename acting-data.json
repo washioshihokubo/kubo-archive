@@ -1068,14 +1068,14 @@
     "category": "日劇",
     "title": "南田南弁護士は天才肌",
     "role": "朝日小春",
-    "date": "2026年10月19日開播",
+    "date": "2026年10月19日－12月28日",
     "description": "以新人律師南田南為主角，描繪她運用獨特視角解決案件、與同事共同成長。",
     "source": "https://www.ktv.jp/minamidaminami/caststaff/",
     "roleDescription": "宮地團隊的新人律師，也是南在司法實習時期的同期；與氷見同為團隊成員。",
     "image": "acting-images/work-31.jpg",
-    "status": "ongoing",
+    "status": "completed",
     "start": "2026-10-19",
-    "verifiedAt": "2026-10-30",
+    "verifiedAt": "2026-12-29",
     "sourceLabel": "作品官方資料",
     "imageType": "宣傳圖",
     "sortDate": "2026-10-19",
@@ -1083,13 +1083,17 @@
       {
         "label": "作品官方資料",
         "url": "https://www.ktv.jp/minamidaminami/caststaff/"
+      },
+      {
+        "label": "關西電視台最終回公告",
+        "url": "https://www.ktv.jp/minamidaminami/topics/24/"
       }
     ],
     "imageSource": "https://www.ktv.jp/minamidaminami/wp-content/uploads/sites/521/2026/09/5_minami_kantere_OGP.jpg",
     "imageCredit": "圖片出處：作品官方網站／官方公告；權利歸各作品權利人所有。",
     "imageMissingReason": "目前未取得可核對的官方圖片，請參閱下方作品來源。",
     "ja": {
-      "date": "2026年10月19日放送開始",
+      "date": "2026年10月19日～12月28日放送",
       "roleDescription": "南田南とは司法修習の同期。新人弁護士として、氷見とともに宮地のチームに所属する。",
       "description": "新人弁護士の南田南が、同僚に支えられながら、独自の視点とひらめきでさまざまな難事件に挑む法廷ドラマ。"
     }
@@ -1176,14 +1180,14 @@
     "category": "電影",
     "title": "巨頭オ",
     "role": "田島詩穂",
-    "date": "2026年12月25日上映預定",
+    "date": "2026年12月25日上映",
     "description": "從網路上流傳的短篇都市傳說出發，描繪一對情侶踏入禁地後遭遇的怪異。",
     "source": "https://kyoto-o-movie.com/",
     "roleDescription": "主角高尾春馬的未婚妻，與他一同前往神祕之地。",
     "image": "acting-images/work-34.jpg",
-    "status": "upcoming",
+    "status": "completed",
     "start": "2026-12-25",
-    "verifiedAt": "2026-10-30",
+    "verifiedAt": "2026-12-29",
     "sourceLabel": "作品官方資料",
     "imageType": "劇照",
     "sortDate": "2026-12-25",
@@ -1201,7 +1205,7 @@
     "imageCredit": "圖片出處：作品官方網站／官方公告；權利歸各作品權利人所有。",
     "imageMissingReason": "目前未取得可核對的官方圖片，請參閱下方作品來源。",
     "ja": {
-      "date": "2026年12月25日公開予定",
+      "date": "2026年12月25日公開",
       "roleDescription": "高尾春馬の婚約者。父の死の真相を追う春馬とともに山奥へ向かい、不可解な出来事に巻き込まれる。",
       "description": "インターネット上で語り継がれてきた都市伝説を映画化。山深い土地を訪れた二人が、「巨頭オ」と呼ばれる怪異に近づいていく。"
     }

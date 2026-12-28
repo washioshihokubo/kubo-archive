@@ -37,6 +37,7 @@
     "ノミネート（提名）": "ノミネート",
     "品牌官方第3集公告": "ブランド公式 第3話のお知らせ",
     "作品官方資料": "作品公式情報",
+    "關西電視台最終回公告": "カンテレ 最終回のお知らせ",
     "NHK官方第23集介紹": "NHK 第23回の紹介",
     "BS富士節目官方網站": "BSフジ 番組公式サイト",
     "主辦日本放送：演出名單": "ニッポン放送 出演者一覧",
@@ -121,7 +122,7 @@
     },
     {year:'2026',title:'報知映画賞・新人賞入圍',
       ja: {"title": "報知映画賞の新人賞にノミネート", "text": "2026年11月10日、第51回報知映画賞の候補者が発表された。久保史緒里は映画『ほどなく、お別れです』の長野玲奈役で新人賞にノミネートされた。"},
-      text:'電影《ほどなく、お別れです》（長野玲奈役）獲第51回報知映画賞新人賞提名，2026年11月10日正式公布。目前仍為候選名單，尚未公布得獎結果。',source:'https://prtimes.jp/main/html/rd/p/000001049.000071317.html'},
+      text:'電影《ほどなく、お別れです》（長野玲奈役）獲第51回報知映画賞新人賞提名，2026年11月10日正式公布。',source:'https://prtimes.jp/main/html/rd/p/000001049.000071317.html'},
   ];
   function actualStatus(w){const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());if(w.status==='upcoming'&&w.start&&today>=w.start)return 'unknown';return w.status||'unknown';}
   function statusLabel(w){
@@ -161,7 +162,7 @@
     $('#acting-detail').innerHTML=`<p class="eyebrow">${esc(w.year)} · ${esc(label(w.category))} · ${esc(label(statusLabel(w)))}</p><h2 id="acting-dialog-title" lang="ja" tabindex="-1" autofocus>${esc(w.title)}</h2><p class="work-lead-role">${esc(label(w.role))}</p>${w.image?`<figure class="acting-photo"><a href="${esc(w.image)}" target="_blank" rel="noopener noreferrer" aria-label="${t('放大','拡大：')}${esc(label(w.imageType))}"><img src="${esc(w.image)}" alt="${esc(w.title)}・${esc(label(w.imageType))}"></a><figcaption>${esc(label(w.imageType))} · ${esc(label(w.imageCredit))}</figcaption></figure>`:`<p class="image-unavailable">${esc(label(w.imageMissingReason))}</p>`}<dl><dt>${t('演出日期','公開・放送・配信・上演日')}</dt><dd lang="${w.detailLang}">${esc(w.date)}</dd><dt>${t('角色簡介','役柄')}</dt><dd lang="${w.detailLang}">${esc(w.roleDescription)}</dd><dt>${t('作品介紹','作品紹介')}</dt><dd lang="${w.detailLang}">${esc(w.description)}</dd></dl>${w.awards?.length?`<section class="acting-awards" aria-label="${t('獎項提名','ノミネート歴')}"><h3>${t('獎項提名','ノミネート歴')}</h3>${w.awards.map(a=>`<p><strong>${esc(a.award)}・${esc(a.category)}</strong> — ${esc(label(a.status))}<br><time>${esc(a.announcedAt)}</time> · <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">${t('報知新聞社正式公告','報知新聞社の発表')} ↗</a></p>`).join('')}</section>`:''}${w.roleNote?`<p class="role-note">${t('名稱核對：','役名について：')}${esc(label(w.roleNote))}</p>`:''}<nav class="work-sources" aria-label="${t('作品來源','出典')}">${(w.sources||[{label:'官方資料',url:w.source}]).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(label(x.label))} ↗</a>`).join('')}</nav><p class="acting-source-note">${t('資料核對：','確認日：')}${esc(w.verifiedAt)} · ${t('預定日期與播出狀態依官方後續公告更新。','日程・放送状況は公式発表に基づき更新します。')}</p>`;
     dialog.showModal();dialog.scrollTop=0;});
   $('#acting-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>opener?.focus());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
-  fetch('acting-data.json?v=history-ja-20261127')
+  fetch('acting-data.json?v=20261229')
     .then(response => {
       if (!response.ok) throw Error('load');
       return response.json();
